@@ -10,10 +10,12 @@ I help healthcare professionals design studies, analyze data, and write scientif
 
 | Project | What it helps you do |
 | --- | --- |
-| [Tongquan — Literature Search & Review](https://tongquan.vuduykien.com/) | Frame PICO questions, search PubMed, and synthesize literature with citations. |
+| [Litican — Literature Search & Review](https://litican.com/) | Turn a research idea into a cited literature review: frame PICO questions, search PubMed, and export a Word draft. |
+| [ChopCal](https://chopcal.com/) | Snap a meal and see a calorie, protein, fat, and carb range for each dish. Android app on Google Play. |
 | [ScholarPrompt](https://scholarprompt.com/) | Explore AI prompts for scientific research workflows. |
 | [135 Medical Research Topics](https://135.vuduykien.com/) | Explore research ideas, study populations, designs, and variables. |
 | [Medical Research Courses](https://khoahoc.vuduykien.com/) | Learn study design, data analysis, and scientific report writing. |
+| [ChatGPT & Codex for Medical Research](https://codex.vuduykien.com/) | An ebook on using ChatGPT and Codex in medical research: writing prompts, checking data, and keeping patient data safe. |
 
 ### Open Source
 
