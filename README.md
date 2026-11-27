@@ -11,6 +11,7 @@ I help healthcare professionals design studies, analyze data, and write scientif
 | Project | What it helps you do |
 | --- | --- |
 | [Litican — Literature Search & Review](https://litican.com/) | Turn a research idea into a cited literature review: frame PICO questions, search PubMed, and export a Word draft. |
+| [BiostatKit](https://biostatkit.com/) | Free biostatistics calculators for medical research: odds ratio, relative risk, NNT, t-test, ROC, sample size, kappa, ICC. Your data never leaves your browser. |
 | [ChopCal](https://chopcal.com/) | Snap a meal and see a calorie, protein, fat, and carb range for each dish. Android app on Google Play. |
 | [ScholarPrompt](https://scholarprompt.com/) | Explore AI prompts for scientific research workflows. |
 | [135 Medical Research Topics](https://135.vuduykien.com/) | Explore research ideas, study populations, designs, and variables. |
